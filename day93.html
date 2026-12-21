@@ -9,6 +9,8 @@
     
 </body>
 <script>
+
+    //reduce method
     let numbers = [10, 20, 30, 40];
 
 let total = numbers.reduce((acc, current) => {
@@ -16,5 +18,16 @@ let total = numbers.reduce((acc, current) => {
 }, 0);
 
 console.log(total);
+
+
+//shop cart total
+
+let prices = [500, 300, 200, 100];
+
+let total1 = prices.reduce((acc, price) => {
+    return acc + price;
+}, 0);
+
+console.log("Total Price:", total1);
 </script>
 </html>
