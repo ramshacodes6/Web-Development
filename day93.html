@@ -29,5 +29,15 @@ let total1 = prices.reduce((acc, price) => {
 }, 0);
 
 console.log("Total Price:", total1);
+
+//reduce right method 
+
+let letters = ["A", "B", "C", "D"];
+
+let result = letters.reduceRight((acc, current) => {
+    return acc + current;
+}, "");
+
+console.log(result);
 </script>
 </html>
